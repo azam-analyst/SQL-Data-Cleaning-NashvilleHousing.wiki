@@ -40,11 +40,13 @@ The output after SQL query:
 
 5.CASE statement to change Y and N to Yes and No:
 
-With the case statement in SoldAsvacant column there wee only two fields:Yes and No after the SQl query:
+In the original dataset it was found there were 52 'Y' and 399 'N' along.With the CASE statement in SoldAsvacant column all the 'Y' and 'N' were replaced with 'Yes' and 'No'. 
+
 
 Before the CASE statement:
 
 <img width="161" alt="5 before case" src="https://user-images.githubusercontent.com/96620728/156901571-24c46048-54fb-42f6-9c07-55f1bde4cb88.png">
+
 
 After the CASE statement:
 
