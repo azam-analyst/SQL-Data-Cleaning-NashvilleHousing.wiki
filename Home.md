@@ -19,11 +19,29 @@ The output after the SQl query:
 <img width="412" alt="2 Before" src="https://user-images.githubusercontent.com/96620728/156901136-fdd13a1f-a8fc-4053-95d5-23f93411a220.png">
 
 3. Splitting PropertyAddress Column:
-Two new columns were added in the dataset named PropertySplitAddress and PropertySplitCity. Then SUBSTRING and CHARINDEX function were used in the SQL query to split the PropertyAddress column into two new column.
+
+Two new columns were added in the dataset named PropertySplitAddress and PropertySplitCity. Then SUBSTRING and CHARINDEX function were used in the SQL query to split the PropertyAddress column into two new column with UPDATE statement. 
 
 The Output after SQL query:
 
 <img width="337" alt="3 Propertyaddress" src="https://user-images.githubusercontent.com/96620728/156901388-9b05df34-864b-4d45-8b20-3940296ff531.png">
+
+4.Splitting OwnerAddress Column:
+
+Three new columns were added in the dataset named OwnerSplitAddress,OwnerSplitCity and OwnerSplitState. Then PARSENAME function were used in the SQL query with REPLACE OwnerAddress data field delimiter from ',' to '.' to split the PropertyAddress column in to three new columns with the UPDATE statement.
+
+The output after SQL query:
+<img width="403" alt="4 Owneraddress" src="https://user-images.githubusercontent.com/96620728/156901517-09baca99-df27-499c-915c-5d70c667350b.png">
+
+5.CASE statement to change Y and N to Yes and No:
+With the case statement in SoldAsvacant column there wee only two fields:Yes and No after the SQl query:
+
+Before the CASE statement:
+<img width="161" alt="5 before case" src="https://user-images.githubusercontent.com/96620728/156901571-24c46048-54fb-42f6-9c07-55f1bde4cb88.png">
+
+After the CASE statement:
+<img width="179" alt="5 aftercase" src="https://user-images.githubusercontent.com/96620728/156901577-cd9fe2ed-d894-4593-82f8-7e4377589a6d.png">
+
 
 
 
