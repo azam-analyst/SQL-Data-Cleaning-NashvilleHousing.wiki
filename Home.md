@@ -28,7 +28,6 @@ The Output after SQL query:
 <img width="337" alt="3 Propertyaddress" src="https://user-images.githubusercontent.com/96620728/156901388-9b05df34-864b-4d45-8b20-3940296ff531.png">
 
 
-
 4.Splitting OwnerAddress Column:
 
 
