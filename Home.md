@@ -36,6 +36,7 @@ The output after SQL query:
 
 <img width="403" alt="4 Owneraddress" src="https://user-images.githubusercontent.com/96620728/156901517-09baca99-df27-499c-915c-5d70c667350b.png">
 
+
 5.CASE statement to change Y and N to Yes and No:
 
 With the case statement in SoldAsvacant column there wee only two fields:Yes and No after the SQl query:
@@ -49,5 +50,19 @@ After the CASE statement:
 <img width="179" alt="5 aftercase" src="https://user-images.githubusercontent.com/96620728/156901577-cd9fe2ed-d894-4593-82f8-7e4377589a6d.png">
 
 
+6.Removing Duplicate values with CTE:
+
+With ROW_NUMBER function in the CTE all the fields having more than 1 count was deleted resulting in removing same data present more than once in the dataset.
+
+Before the SQL query:
+
+<img width="299" alt="6 row_number_before" src="https://user-images.githubusercontent.com/96620728/156901650-b0de0835-9ce3-4622-9f44-f8e5286e71cd.png">
+
+After the SQL query to remove duplicates:
+
+<img width="311" alt="6 row_number_after" src="https://user-images.githubusercontent.com/96620728/156901662-aee2d623-e82a-45cd-9dbf-cc18263953e8.png">
+
+
+7. Finally the unused columns were deleted with DELETE statement which were manipulated in the data cleaning process.
 
 
